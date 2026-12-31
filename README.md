@@ -7,7 +7,7 @@ NLP-powered resume-to-job-description compatibility scorer and skill-gap analyze
 - **Testing & DevOps:** pytest, Docker, GitHub Actions CI
 
 ## Milestone Roadmap
-- [ ] M1: FastAPI scaffold + core text cleaning and skill-extraction module
+- [x] M1: FastAPI scaffold + core text cleaning and skill-extraction module
 - [ ] M2: TF-IDF cosine similarity scoring engine (0–100 score + matched/missing skills)
 - [ ] M3: POST /api/match endpoint accepting resume text and job description
 - [ ] M4: pytest suite covering tokenization, empty inputs, skill gaps, and scoring range
